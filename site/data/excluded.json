@@ -1,0 +1,35 @@
+{
+ "generatedAt": "2026-12-03T05:30:30.934Z",
+ "excluded": [
+  {
+   "provider": "joyn",
+   "slug": "higurashi-when-they-cry-gou",
+   "title": "Higurashi: When They Cry - GOU",
+   "reason": "aktuell keine gratis Folgen (nur Joyn+)"
+  },
+  {
+   "provider": "joyn",
+   "slug": "the-promised-neverland",
+   "title": "The Promised Neverland",
+   "reason": "aktuell keine gratis Folgen (nur Joyn+)"
+  },
+  {
+   "provider": "joyn",
+   "slug": "magical-girl-special-ops-asuka",
+   "title": "Magical Girl Special Ops Asuka",
+   "reason": "aktuell keine gratis Folgen (nur Joyn+)"
+  },
+  {
+   "provider": "joyn",
+   "slug": "pantheon",
+   "title": "Pantheon",
+   "reason": "aktuell keine gratis Folgen (nur Joyn+)"
+  },
+  {
+   "provider": "joyn",
+   "slug": "angels-of-death",
+   "title": "Angels of Death",
+   "reason": "aktuell keine gratis Folgen (nur Joyn+)"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+  "_comment": "Handkuratierte Konfiguration. Alles hier wird beim Build gegen die echten Seiten geprüft (HTTP 200, Titel, Gratis-Lizenz). Fehlschläge landen in site/data/excluded.json.",
+  "joyn": {
+    "hub": "https://www.joyn.de/anime",
+    "extraSlugs": [
+      "the-eminence-in-shadow",
+      "solo-leveling",
+      "frieren-nach-dem-ende-der-reise",
+      "to-love-ru-darkness",
+      "tada-never-falls-in-love",
+      "z-wie-zorro",
+      "detektiv-conan",
+      "dragonball",
+      "one-piece"
+    ],
+    "_dubRules": "Marke ProSieben MAXX/ProSieben/Sat.1/kabel eins/sixx = lief als deutsche Fassung im deutschen Free-TV => 'bestätigt'. Marke 'aniverse TV' o.ä. => 'wahrscheinlich' (Joyn kennzeichnet OmU-Titel in der Redaktion, diese sind ausgeschlossen).",
+    "tvBrands": [
+      "ProSieben MAXX",
+      "ProSieben",
+      "SAT.1",
+      "Sat.1",
+      "kabel eins",
+      "sixx",
+      "SAT.1 Gold",
+      "ProSieben Fun"
+    ],
+    "knownOmU": [
+      "fruits-basket",
+      "laid-back-camp",
+      "oddtaxi"
+    ],
+    "anilist": {
+      "one-piece": 21,
+      "dragonball": 223,
+      "detektiv-conan": 235,
+      "clannad-dpp0mkvw37d3": 2167,
+      "hyouka": 12189,
+      "tada-never-falls-in-love": 100179,
+      "to-love-ru-darkness": 13663,
+      "solo-leveling": 151807,
+      "yaiba-samurai-legend": 177476,
+      "kanon": 1530,
+      "z-wie-zorro": 3010,
+      "higurashi-when-they-cry-gou": 114446,
+      "naruto-shippuden-dp9lg5cqfaaj": 1735,
+      "gosick": 8425,
+      "the-eminence-in-shadow": 130298,
+      "the-promised-neverland": 101759,
+      "angels-of-death": 99629,
+      "frieren-nach-dem-ende-der-reise": 154587
+    }
+  },
+  "pluto": {
+    "_basis": "Pluto TV (gratis, werbefinanziert) – Synchro-Angabe laut Anime2You-Berichten vom 06.–14.11.2026 ('Sprache: Deutsch').",
+    "items": [
+      {
+        "slug": "black-clover",
+        "title": "Black Clover",
+        "anilist": 97940,
+        "coverage": "Staffel 1: Folgen 1–51 (komplett)",
+        "source": "https://www.anime2you.de/news/1068729/pluto-tv-dr-stone-und-mehr/",
+        "reported": "2026-11-06"
+      },
+      {
+        "slug": "dr-stone",
+        "title": "Dr. STONE",
+        "anilist": 105333,
+        "coverage": "Staffel 1: 23 von 24 Folgen · Staffel 2: 10 von 11 Folgen (Folge 3 fehlt)",
+        "source": "https://www.anime2you.de/news/1069625/pluto-tv-shield-hero-und-mehr/",
+        "reported": "2026-11-10"
+      },
+      {
+        "slug": "the-rising-of-the-shield-hero",
+        "title": "The Rising of the Shield Hero",
+        "anilist": 99263,
+        "coverage": "Staffel 1: Folgen 1–25 (komplett)",
+        "source": "https://www.anime2you.de/news/1069625/pluto-tv-shield-hero-und-mehr/",
+        "reported": "2026-11-10"
+      },
+      {
+        "slug": "my-hero-academia",
+        "title": "My Hero Academia",
+        "anilist": 21459,
+        "coverage": "Staffel 1: komplett (13 Folgen) · Staffel 2: 13 von 25 Folgen",
+        "source": "https://www.anime2you.de/news/1071367/pluto-tv-fruits-basket-und-mehr/",
+        "reported": "2026-11-14"
+      }
+    ]
+  },
+  "youtube": {
+    "_basis": "Offizieller TOGGO-YouTube-Kanal (Super RTL / WDR mediagroup-Umfeld, Sender-Kanal). Videotitel enthalten 'Deutsch' + 'Ganze Folge'.",
+    "playlists": [
+      {
+        "id": "PLl6LS16_0TSoD5D_YXyphwGYRnGeIrh1S",
+        "channel": "TOGGO",
+        "title": "Beyblade X",
+        "anilist": 165159
+      },
+      {
+        "id": "PLl6LS16_0TSpr0H0hwq7mKsUAJHB93J3R",
+        "channel": "TOGGO",
+        "title": "Beyblade Burst QuadStrike",
+        "anilist": 166062
+      },
+      {
+        "id": "PLl6LS16_0TSriAVF-YeXydKuAnHPXlxk4",
+        "channel": "TOGGO",
+        "title": "Pokémon Horizonte: Die Serie",
+        "anilist": 158871
+      }
+    ]
+  }
+}

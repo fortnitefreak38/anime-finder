@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Logs and local env
+*.log
+.env
+.env.*
+!.env.example
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*~
+
+# Local runtime leftovers
+.cache/
+tmp/

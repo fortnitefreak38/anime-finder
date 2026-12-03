@@ -1,0 +1,13 @@
+{
+  "name": "anime-finder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Findet Anime mit deutscher Synchro – nur legale UND kostenlose offizielle Streams.",
+  "scripts": {
+    "build-data": "node scripts/build-data.mjs",
+    "start": "node server.mjs",
+    "shots": "python3 scripts/screenshots.py"
+  },
+  "engines": { "node": ">=20" }
+}

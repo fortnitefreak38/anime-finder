@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AnimeFinder DE – Anime mit deutscher Synchro, legal & gratis</title>
+<meta name="description" content="Finde Anime mit deutscher Synchro, die du offiziell und kostenlos streamen kannst – Joyn, Pluto TV und offizielle YouTube-Kanäle.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎌</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./" aria-label="AnimeFinder DE Startseite"><span class="logo">🎌</span><span>AnimeFinder <b>DE</b></span></a>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="search" role="tab" aria-selected="true">Suche</button>
+      <button class="tab" data-view="browse" role="tab" aria-selected="false">Stöbern</button>
+      <button class="tab" data-view="about" role="tab" aria-selected="false">Info</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="hero">
+    <h1>Anime mit <span class="grad">deutscher Synchro</span> – legal &amp; gratis</h1>
+    <p>Nur offizielle, kostenlose Quellen: Joyn, Pluto TV und die YouTube-Kanäle der Sender. Keine Piraterie, keine Bezahl-Abos.</p>
+  </section>
+
+  <section id="view-search" class="view">
+    <form id="searchForm" class="searchbox" role="search" autocomplete="off">
+      <input id="q" type="search" placeholder="Anime-Titel eingeben, z. B. One Piece, Black Clover, Beyblade …" aria-label="Anime-Titel suchen" autofocus>
+      <button type="submit">Suchen</button>
+    </form>
+    <div class="quick" id="quick" aria-label="Schnellauswahl"></div>
+    <div id="searchStatus" class="status" aria-live="polite"></div>
+    <div id="searchResults" class="results"></div>
+  </section>
+
+  <section id="view-browse" class="view" hidden>
+    <div class="filters">
+      <label class="field">Filter<input id="bq" type="search" placeholder="Im Katalog filtern …"></label>
+      <label class="field">Anbieter
+        <select id="bprov"><option value="">Alle</option><option value="joyn">Joyn</option><option value="pluto">Pluto TV</option><option value="youtube">YouTube (offiziell)</option></select>
+      </label>
+      <label class="field">Genre<select id="bgenre"><option value="">Alle</option></select></label>
+      <label class="field">Sortierung
+        <select id="bsort"><option value="title">A–Z</option><option value="year">Neueste zuerst</option><option value="score">Beliebteste (AniList)</option></select>
+      </label>
+      <label class="check"><input type="checkbox" id="bunsure"> Auch unsichere Synchro-Treffer zeigen</label>
+    </div>
+    <div id="browseStatus" class="status" aria-live="polite"></div>
+    <div id="browseResults" class="grid"></div>
+  </section>
+
+  <section id="view-about" class="view prose" hidden>
+    <h2>So funktioniert’s</h2>
+    <p>AnimeFinder DE zeigt dir nur Anime, die du <b>offiziell, kostenlos und mit deutscher Synchro</b> schauen kannst. Bezahldienste (Netflix, Prime Video, Disney+, Crunchyroll, ADN …) werden bewusst <b>nicht</b> aufgelistet – Crunchyroll hat sein Gratis-Angebot in Deutschland am 31.12.2025 eingestellt.</p>
+    <h3>Woher kommen die Daten?</h3>
+    <ul>
+      <li><b>Joyn</b> – öffentliche Anime-Rubrik und Serienseiten: Lizenztyp „AVOD“ (gratis mit Werbung), welche Folgen gratis sind, Deep-Links zu Folgen.</li>
+      <li><b>Pluto TV</b> – kuratierte Titelliste, jede Seite wird beim Update geprüft.</li>
+      <li><b>YouTube</b> – Playlists des offiziellen TOGGO-Kanals mit ganzen Folgen auf Deutsch; direkt eingebettet.</li>
+      <li><b>AniList</b> – Cover, Genres, Jahr, alternative Titel.</li>
+    </ul>
+    <h3>Woran erkenne ich die deutsche Synchro?</h3>
+    <ul>
+      <li><span class="badge ok">bestätigt</span> – lief als deutsche Fassung im Free-TV (z. B. ProSieben MAXX bei Joyn) bzw. deutsche Videotitel auf dem offiziellen Kanal.</li>
+      <li><span class="badge rep">laut Bericht</span> – Fachpresse (Anime2You) meldet „Sprache: Deutsch“; der Anbieter selbst weist die Tonspur nicht maschinenlesbar aus.</li>
+      <li><span class="badge warn">wahrscheinlich</span> – deutscher Katalog, aber kein Beleg; Tonspur im Player prüfen. Standardmäßig ausgeblendet.</li>
+    </ul>
+    <h3>Grenzen</h3>
+    <ul>
+      <li>Der Gratis-Katalog ist <b>klein</b> und wechselt mit den Lizenzen. Viele bekannte Titel (Demon Slayer, Spy x Family, Jujutsu Kaisen …) gibt es aktuell nur in Bezahl-Abos – dann findest du sie hier nicht.</li>
+      <li>Es gibt keine offizielle Schnittstelle, die „deutsche Synchro“ pro Folge sicher ausweist; deshalb die drei Stufen oben.</li>
+      <li>Die Daten sind ein Schnappschuss (siehe „Stand“ unten) und werden regelmäßig neu erzeugt.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span id="stand">Stand: …</span> ·
+    Daten: Joyn, Pluto TV, YouTube, <a href="https://anilist.co" target="_blank" rel="noopener">AniList</a> ·
+    Alle Streams gehören den jeweiligen Anbietern; dies ist ein privates Projekt ohne Verbindung zu ihnen.
+  </div>
+</footer>
+<script src="app.js" type="module"></script>
+</body>
+</html>

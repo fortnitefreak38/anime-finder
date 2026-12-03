@@ -1,0 +1,1291 @@
+{
+ "generatedAt": "2026-12-03T05:30:30.934Z",
+ "note": "Nur legale UND kostenlose offizielle Quellen mit (belegter oder berichteter) deutscher Synchro. Siehe README für Grenzen.",
+ "providers": {
+  "joyn": "Joyn (gratis mit Werbung)",
+  "pluto": "Pluto TV (gratis mit Werbung)",
+  "youtube": "Offizielle YouTube-Kanäle"
+ },
+ "count": 21,
+ "anime": [
+  {
+   "id": "al:166062",
+   "anilistId": 166062,
+   "title": "Beyblade Burst QuadStrike",
+   "titles": [
+    "Beyblade Burst QuadStrike",
+    "Beyblade Burst QuadStrike",
+    "ベイブレードバースト クアッドストライク",
+    "ベイブレードバースト BU",
+    "Beyblade Burst BU"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b166062-TMMGelSGcWJu.jpg",
+   "color": "#a135ff",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Sci-Fi",
+    "Sports"
+   ],
+   "score": 58,
+   "descriptionEn": "The stage is set for a masquerade tournament, but the Dark Prince isn’t the only belle at this ball! Enter: the masked Blader known as ‘Quadra’. Wielding her elemental Bey, Lightning Pandora, Quadra has defeated every foe to come her way. Meanwhile, Quadra’s brother, Pax, is busy studying the elemental powers radiating from a series of mysterious ruins nearby. Bel might be the Dark Prince, but this adventure is full of even darker secrets!",
+   "descriptionDe": "",
+   "anilistUrl": "https://anilist.co/anime/166062",
+   "sources": [
+    {
+     "provider": "youtube",
+     "kind": "youtube",
+     "providerName": "YouTube · TOGGO (offizieller Kanal)",
+     "access": "Gratis (YouTube, evtl. Werbung)",
+     "url": "https://www.youtube.com/playlist?list=PLl6LS16_0TSpr0H0hwq7mKsUAJHB93J3R",
+     "playlist": "PLl6LS16_0TSpr0H0hwq7mKsUAJHB93J3R",
+     "playlistTitle": "Beyblade Burst Quadstrike | Ganze Folgen Deutsch | TOGGO",
+     "videos": [
+      {
+       "id": "DI6xjYfR_1A",
+       "title": "Beyblade Burst Quadstrike | Elementarbattle! Ultimativer Showdown! | Ganze Folge | TOGGO Serien",
+       "published": "2024-12-30"
+      },
+      {
+       "id": "wBZU2JG-IlY",
+       "title": "Beyblade Burst Quadstrike | Resonanz gegen Elementarkraft | Ganze Folge | TOGGO Serien",
+       "published": "2024-12-30"
+      },
+      {
+       "id": "mP51C0xU880",
+       "title": "Beyblade Burst Quadstrike | Achilles gegen Pandemonium! Zusammenstoß! | Ganze Folge | TOGGO Serien",
+       "published": "2024-12-16"
+      },
+      {
+       "id": "R0oFWylJYLA",
+       "title": "Beyblade Burst Quadstrike | Vroom-Vroom-Revolution! Eine Heldenreise! | Ganze Folge | TOGGO Serien",
+       "published": "2024-12-16"
+      },
+      {
+       "id": "16zRX5Dd9yo",
+       "title": "Beyblade Burst Quadstrike | Leitstern Turnier! | Ganze Folge | TOGGO Serien",
+       "published": "2024-12-09"
+      },
+      {
+       "id": "b5jimTGt7y0",
+       "title": "Beyblade Burst Quadstrike | Schreckliches Schicksal! Ruin Pandemonium! | Ganze Folge | TOGGO Serien",
+       "published": "2024-12-09"
+      },
+      {
+       "id": "TIaiVxiWw0Q",
+       "title": "Beyblade Burst Quadstrike | Unbesiegbare Schatten! Aiger gegen Bel! | Ganze Folge | TOGGO Serien",
+       "published": "2024-12-02"
+      },
+      {
+       "id": "Et93DUwVm0U",
+       "title": "Beyblade Burst Quadstrike | Strahlendes Finale! | Ganze Folge | TOGGO Serien",
+       "published": "2024-12-02"
+      },
+      {
+       "id": "o4va-3IFIlI",
+       "title": "Beyblade Burst Quadstrike | Dunkelheit entfesselt! Winde der Veränderung! |Ganze Folge |TOGGO Serien",
+       "published": "2024-11-25"
+      },
+      {
+       "id": "4zW3HmuGVnU",
+       "title": "Beyblade Burst Quadstrike | Lodernde Battles! Äther Arena! | Ganze Folge | TOGGO Serien",
+       "published": "2024-11-25"
+      },
+      {
+       "id": "c6AV3H3eiPY",
+       "title": "Beyblade Burst Quadstrike | Wilder Sprint! Battle Marathon! | Ganze Folge | TOGGO Serien",
+       "published": "2024-11-21"
+      },
+      {
+       "id": "xZjmSlVbx0k",
+       "title": "Beyblade Burst Quadstrike | Ritterlichkeit ohne Grenzen! Whirl Knight! | Ganze Folge | TOGGO Serien",
+       "published": "2024-11-18"
+      },
+      {
+       "id": "hgn8sKaiDtA",
+       "title": "Beyblade Burst Quadstrike | Turbo Zeit! Zeal Achilles! | Ganze Folge | TOGGO Serien",
+       "published": "2024-11-18"
+      },
+      {
+       "id": "nRvjmlr3M9E",
+       "title": "Beyblade Burst Quadstrike | Tag-Team! Durchbrich die Grenze! | Ganze Folge | TOGGO Serien",
+       "published": "2024-11-11"
+      },
+      {
+       "id": "m2tVteMSnV0",
+       "title": "Beyblade Burst Quadstrike | Wirbelsturm-Winde! Twister Pandora! | Ganze Folge | TOGGO Serien",
+       "published": "2024-11-11"
+      }
+     ],
+     "coverage": "Playlist „Beyblade Burst Quadstrike | Ganze Folgen Deutsch | TOGGO“ – hier die 15 neuesten Folgen, die komplette Liste im Player",
+     "dub": {
+      "level": "confirmed",
+      "basis": "Offizieller Sender-Kanal TOGGO: Playlist „Beyblade Burst Quadstrike | Ganze Folgen Deutsch | TOGGO“, 0 von 15 Videotiteln mit „Deutsch“, 15 mit „Ganze Folge“."
+     },
+     "checked": "2026-12-03T05:30:30.934Z"
+    }
+   ],
+   "bestDub": "confirmed"
+  },
+  {
+   "id": "al:165159",
+   "anilistId": 165159,
+   "title": "BEYBLADE X",
+   "titles": [
+    "BEYBLADE X",
+    "BEYBLADE X",
+    "BEYBLADE X",
+    "ベイブレードエックス",
+    "ベイブレイド X",
+    "Бейблейд Х"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx165159-aCFC9Sng7t4M.png",
+   "color": "#28aee4",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sports"
+   ],
+   "score": 65,
+   "descriptionEn": "Bird Kazami, aiming to become a pro Blader, meets former champion Ekusu Kurosu, also known as 'Kamen X', and forms a team so that they can aim for the \"top\" of the X Tower. But what awaits them is a spectacular battle that no one has ever seen before. The yet unseen 'X'. The super accelerated (Xtreme) Beyblade runs through a new era!",
+   "descriptionDe": "",
+   "anilistUrl": "https://anilist.co/anime/165159",
+   "sources": [
+    {
+     "provider": "youtube",
+     "kind": "youtube",
+     "providerName": "YouTube · TOGGO (offizieller Kanal)",
+     "access": "Gratis (YouTube, evtl. Werbung)",
+     "url": "https://www.youtube.com/playlist?list=PLl6LS16_0TSoD5D_YXyphwGYRnGeIrh1S",
+     "playlist": "PLl6LS16_0TSoD5D_YXyphwGYRnGeIrh1S",
+     "playlistTitle": "Beyblade X | Ganze Folgen Deutsch | TOGGO",
+     "videos": [
+      {
+       "id": "DKPPPXzaSGo",
+       "title": "Beyblade X Deutsch | Cross Taktiken | Ganze Folge | TOGGO",
+       "published": "2026-11-28"
+      },
+      {
+       "id": "QK4EbMop-10",
+       "title": "Beyblade X Deutsch | Der Verräter verrät | Ganze Folge | TOGGO",
+       "published": "2026-11-28"
+      },
+      {
+       "id": "-7ZLd5dQaDk",
+       "title": "Beyblade X Deutsch | Kraft ohne Motiv | Ganze Folge | TOGGO",
+       "published": "2026-11-28"
+      },
+      {
+       "id": "dS5rpAjjk2k",
+       "title": "Beyblade X Deutsch | Das Battle Royale des wahren X | Ganze Folge | TOGGO",
+       "published": "2026-11-28"
+      },
+      {
+       "id": "r73018usa9U",
+       "title": "Beyblade X Deutsch | Ein Prozent Hoffnung | Ganze Folge | TOGGO",
+       "published": "2026-10-31"
+      },
+      {
+       "id": "jWY7qI7Im_Y",
+       "title": "Beyblade X Deutsch | Die Zukunft jenseits davon | Ganze Folge | TOGGO",
+       "published": "2026-10-31"
+      },
+      {
+       "id": "NCUWE0C_J2c",
+       "title": "Beyblade X Deutsch | Das Ziel des Drachen | Ganze Folge | TOGGO",
+       "published": "2026-10-31"
+      },
+      {
+       "id": "tlQB3jaekpE",
+       "title": "Beyblade X Deutsch | Konflikt im X | Ganze Folge | TOGGO",
+       "published": "2026-10-31"
+      },
+      {
+       "id": "s7bxNyeMd04",
+       "title": "Beyblade X Deutsch | An den Ort | Ganze Folge | TOGGO",
+       "published": "2026-10-31"
+      },
+      {
+       "id": "Gy5srY91DA0",
+       "title": "Beyblade X Deutsch | Motiv zu Motiv | Ganze Folge | TOGGO",
+       "published": "2026-09-26"
+      },
+      {
+       "id": "OFZnB-FmknY",
+       "title": "Beyblade X Deutsch | Wachsende Kraft | Ganze Folge | TOGGO",
+       "published": "2026-09-26"
+      },
+      {
+       "id": "2EfvaSzo-20",
+       "title": "Beyblade X Deutsch | Zukunfts-Profis | Ganze Folge | TOGGO",
+       "published": "2026-09-26"
+      },
+      {
+       "id": "WhwAYxd6ulU",
+       "title": "Beyblade X Deutsch | Wechseln oder auflösen | Ganze Folge | TOGGO",
+       "published": "2026-09-26"
+      },
+      {
+       "id": "dIC7ZKmV4pw",
+       "title": "Beyblade X Deutsch | Blick in die Zukunft | Ganze Folge | TOGGO",
+       "published": "2026-08-29"
+      },
+      {
+       "id": "yPHDj_Len78",
+       "title": "Beyblade X Deutsch | Die Wahl des Phönix | Ganze Folge | TOGGO",
+       "published": "2026-08-29"
+      }
+     ],
+     "coverage": "Playlist „Beyblade X | Ganze Folgen Deutsch | TOGGO“ – hier die 15 neuesten Folgen, die komplette Liste im Player",
+     "dub": {
+      "level": "confirmed",
+      "basis": "Offizieller Sender-Kanal TOGGO: Playlist „Beyblade X | Ganze Folgen Deutsch | TOGGO“, 15 von 15 Videotiteln mit „Deutsch“, 15 mit „Ganze Folge“."
+     },
+     "checked": "2026-12-03T05:30:30.934Z"
+    }
+   ],
+   "bestDub": "confirmed"
+  },
+  {
+   "id": "al:97940",
+   "anilistId": 97940,
+   "title": "Black Clover",
+   "titles": [
+    "Black Clover",
+    "Black Clover",
+    "ブラッククローバー",
+    "תלתן שחור",
+    "แบล็กโคลเวอร์",
+    "Чёрный клевер"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97940-fyh8o7gNbha0.png",
+   "color": "#d6c96b",
+   "year": 2017,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "score": 79,
+   "descriptionEn": "In a world where magic is everything, Asta and Yuno are both found abandoned at a church on the same day. While Yuno is gifted with exceptional magical powers, Asta is the only one in this world without any. At the age of fifteen, both receive grimoires, magic books that amplify their holder’s magic. Asta’s is a rare Grimoire of Anti-Magic that negates and repels his opponent’s spells. Being opposite but good rivals, Yuno and Asta are ready for the hardest of challenges to achieve their common dream: to be the Wizard King. Giving up is never an option!",
+   "descriptionDe": "Asta und Yuno wachsen gemeinsam in einer Welt voller Magie auf. Während Yuno mächtige Kräfte besitzt, ist Asta völlig magielos. Mit einem Anti-Magie-Grimoire kämpfen beide Rivalen darum, König der Magier zu werden. Streame Black Clover kostenlos auf Pluto TV.",
+   "anilistUrl": "https://anilist.co/anime/97940",
+   "sources": [
+    {
+     "provider": "pluto",
+     "kind": "stream",
+     "providerName": "Pluto TV",
+     "access": "Gratis mit Werbung (ohne Konto)",
+     "url": "https://pluto.tv/gsa/shows/black-clover/",
+     "episodes": [],
+     "coverage": "Staffel 1: Folgen 1–51 (komplett)",
+     "dub": {
+      "level": "reported",
+      "basis": "Deutsche Synchro laut Anime2You-Bericht vom 06.11.2026 (\"Sprache: Deutsch\"). Pluto selbst weist die Tonspur nicht in den Seitendaten aus.",
+      "reference": "https://www.anime2you.de/news/1068729/pluto-tv-dr-stone-und-mehr/"
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Pluto TV verändert sein On-Demand-Angebot laufend; Folgenzahl kann abweichen."
+    }
+   ],
+   "bestDub": "reported"
+  },
+  {
+   "id": "al:2167",
+   "anilistId": 2167,
+   "title": "Clannad",
+   "titles": [
+    "Clannad",
+    "CLANNAD",
+    "ＣＬＡＮＮＡＤ -クラナド-"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2167-pSDBcyc0vjej.jpg",
+   "color": "#bbbbff",
+   "year": 2007,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "score": 77,
+   "descriptionEn": "Tomoya is a bitter, third year high school student. His mother passed away, causing his father to resort to alcohol and gambling. Tomoya is distant with his father and has become a delinquent in the years since his mother's death. Walking to school, he meets Nagisa Furukawa who is a year older but is repeating the grade due to illness. She is alone, as most of her friends have moved on. The two begin hanging out, and as time goes by, Tomoya finds his life shifting in a new direction.",
+   "descriptionDe": "Clannad spielt in einer Oberschule, in einer nicht namentlich erwähnten japanischen Stadt.",
+   "anilistUrl": "https://anilist.co/anime/2167",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/clannad-dpp0mkvw37d3",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S1E1 – Wo die Kirschblüten fallen",
+       "url": "https://www.joyn.de/serien/clannad-dpp0mkvw37d3/1-1-wo-die-kirschblueten-fallen"
+      },
+      {
+       "label": "Neueste gratis Folge: S2E20 – Die Zeit mit Ushio",
+       "url": "https://www.joyn.de/serien/clannad-dpp0mkvw37d3/2-20-die-zeit-mit-ushio"
+      }
+     ],
+     "coverage": "Staffel 1: Folge 1–20 (20 gratis) · Staffel 2: Folge 1–20 (20 gratis)",
+     "dub": {
+      "level": "likely",
+      "basis": "Joyn-Katalog (Marke: aniverse TV), deutsche Seite ohne OmU-Kennzeichnung. Tonspur bitte im Player prüfen."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "likely"
+  },
+  {
+   "id": "al:235",
+   "anilistId": 235,
+   "title": "Detective Conan",
+   "titles": [
+    "Detective Conan",
+    "Meitantei Conan",
+    "名探偵コナン",
+    "Case Closed",
+    "Detectiu Conan",
+    "הבלש קונאן",
+    "Detektyw Conan",
+    "المحقق كونان",
+    "名侦探柯南",
+    "Meitantei Conan: Keisaku Gakkou Hen - Wild Police Story",
+    "名探偵コナン 警察学校編 Wild Police Story",
+    "Détective Conan",
+    "ยอดนักสืบจิ๋วโคนัน",
+    "Thám Tử Lừng Danh Conan",
+    "Detektiv Conan",
+    "Detetive Conan"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
+   "color": "#28a1e4",
+   "year": 1996,
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Mystery",
+    "Psychological"
+   ],
+   "score": 82,
+   "descriptionEn": "Kudo Shinichi is a seventeen year-old high school detective whom people call the \"Modern Sherlock Holmes.\" However, one night after a date with his childhood sweetheart, Ran, Shinichi witnessed an illegal trade and, caught off his guard, was knocked unconscious and fed a drug that was supposed to kill him... but he woke up and found himself shrunken to a seven year-old. In order to track down the men who did this to him, Shinichi hid his identity and lived with Ran, whose father happened to be a hopeless detective, and with that came a series of murders and mysteries that he must solve. \n\n\n\n\n\n\nNote:\n\n- Includes Keisatsu Gakkou-hen - Wild Police Story in episodes 1029, 1038, 1042, 1061\n\n- Episodes 11, 52, 76, 118, 162, 184, 208, 342, 356, 449, 452, 487, 488, 489, 490, 515, 516, 521, 522, 651, 734, 804, 805, 927, 928, 1187 aired with a runtime of ~50 minutes as opposed to the standard 25 minute long episode.\n\n- Episodes 96, 129, 174, 219, 263, 304, 383, 479 aired with a runtime of ~90 minutes as opposed to the standard 25 minute long episode.\n\n- Episode 345, 425 aired with a runtime of ~115 minutes as opposed to the standard 25 minute long episode.",
+   "descriptionDe": "Durch eine chemische Substanz wird der Hobby-Detektiv Shin'ichi Kudo über Nacht vom Teenager zum Grundschüler. Der eigentlich 17-Jährige muss nun im Körper eines Jungen Fälle lösen, ohne erkannt zu werden. Heimlich löst er die Fälle des Privatdetektivs Kogoro Mori.",
+   "anilistUrl": "https://anilist.co/anime/235",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/detektiv-conan",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S1E179 – Die Spinnenkönigin (3)",
+       "url": "https://www.joyn.de/serien/detektiv-conan/1-179-die-spinnenkoenigin-3"
+      },
+      {
+       "label": "Neueste gratis Folge: S1E196 – Notruf von oben",
+       "url": "https://www.joyn.de/serien/detektiv-conan/1-196-notruf-von-oben"
+      }
+     ],
+     "coverage": "Staffel 1: Folge 179–196 (18 gratis)",
+     "dub": {
+      "level": "confirmed",
+      "basis": "Lief als deutsche Fassung im Free-TV (ProSieben MAXX); Joyn zeigt die Folgen aus dem Sender-Programm."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "confirmed"
+  },
+  {
+   "id": "al:105333",
+   "anilistId": 105333,
+   "title": "Dr. STONE",
+   "titles": [
+    "Dr. STONE",
+    "Dr. STONE",
+    "Dr.STONE",
+    "Dcst",
+    "石纪元",
+    "ドクターストーン",
+    "ดร.สโตน เจ้าแห่งวิทยาศาสตร์กู้คืนอารยธรรมโลก",
+    "Доктор Стоун"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx105333-GybuoSoOZfpH.jpg",
+   "color": "#c9d678",
+   "year": 2019,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "score": 81,
+   "descriptionEn": "After five years of harboring unspoken feelings, high-schooler Taiju Ooki is finally ready to confess his love to Yuzuriha Ogawa. Just when Taiju begins his confession however, a blinding green light strikes the Earth and petrifies mankind around the world— turning every single human into stone.\n\n\n\nSeveral millennia later, Taiju awakens to find the modern world completely nonexistent, as nature has flourished in the years humanity stood still. Among a stone world of statues, Taiju encounters one other living human: his science-loving friend Senkuu, who has been active for a few months. Taiju learns that Senkuu has developed a grand scheme—to launch the complete revival of civilization with science. Taiju's brawn and Senkuu's brains combine to forge a formidable partnership, and they soon uncover a method to revive those petrified.\n\n\n\nHowever, Senkuu's master plan is threatened when his ideologies are challenged by those who awaken. All the while, the reason for mankind's petrification remains unknown.",
+   "descriptionDe": "Tausende Jahre nach der Versteinerung der Menschheit erwacht der geniale Wissenschaftler Senku Ishigami. Gemeinsam mit seinem Kindheitsfreund Taiju will er die Zivilisation mithilfe der Wissenschaft von Grund auf neu aufbauen. Streame Dr. Stone kostenlos auf Pluto TV.",
+   "anilistUrl": "https://anilist.co/anime/105333",
+   "sources": [
+    {
+     "provider": "pluto",
+     "kind": "stream",
+     "providerName": "Pluto TV",
+     "access": "Gratis mit Werbung (ohne Konto)",
+     "url": "https://pluto.tv/gsa/shows/dr-stone/",
+     "episodes": [],
+     "coverage": "Staffel 1: 23 von 24 Folgen · Staffel 2: 10 von 11 Folgen (Folge 3 fehlt)",
+     "dub": {
+      "level": "reported",
+      "basis": "Deutsche Synchro laut Anime2You-Bericht vom 10.11.2026 (\"Sprache: Deutsch\"). Pluto selbst weist die Tonspur nicht in den Seitendaten aus.",
+      "reference": "https://www.anime2you.de/news/1069625/pluto-tv-shield-hero-und-mehr/"
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Pluto TV verändert sein On-Demand-Angebot laufend; Folgenzahl kann abweichen."
+    }
+   ],
+   "bestDub": "reported"
+  },
+  {
+   "id": "al:223",
+   "anilistId": 223,
+   "title": "Dragon Ball",
+   "titles": [
+    "Dragon Ball",
+    "Dragon Ball",
+    "ドラゴンボール",
+    "Dragonball",
+    "Bola de Drac",
+    "דרגון בול ",
+    "ดราก้อนบอล",
+    "Bảy Viên Ngọc Rồng",
+    "DB",
+    "Драконий жемчуг"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx223-scE5uJfXqqj8.png",
+   "color": "#e48635",
+   "year": 1986,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "score": 78,
+   "descriptionEn": "Goku Son is a young boy who lives in the woods all alone—that is until a girl named Bulma runs into him in her search for a set of magical objects called the \"Dragon Balls.\" Since the artifacts are said to grant one wish to whoever collects all seven, Bulma hopes to gather them and wish for a perfect boyfriend. Goku happens to be in possession of a dragon ball, but unfortunately for Bulma, he refuses to part ways with it, so she makes him a deal: he can tag along on her journey if he lets her borrow the dragon ball's power. With that, the two set off on the journey of a lifetime.\n\n\n\nThey don't go on the journey alone. On the way, they meet the old Muten-Roshi and wannabe disciple Kuririn, with whom Goku trains to become a stronger martial artist for the upcoming World Martial Arts Tournament. However, it's not all fun and games; the ability to make any wish come true is a powerful one, and there are others who would do much worse than just wishing for a boyfriend. To stop those who would try to abuse the legendary power, they train to become stronger fighters, using their newfound strength to help the people around them along the way.",
+   "descriptionDe": "Der junge Son-Goku lebt tief in den Bergen ein unbeschwertes und unschuldiges Leben. Ihm gehört ein Ball, den ihm einst der Mann gab, bei dem er aufwuchs. Eines Tages tritt Bulma in sein Leben - ein Mädchen, das ihm erzählt, sein Ball wäre tatsächlich ein Dragonball: eine von sieben magischen Kristallkugeln, die an den unterschiedlichsten Orten versteckt sind. Gemeinsam machen sie sich auf eine Suche voller Abenteuer und merkwürdiger Begegnungen.",
+   "anilistUrl": "https://anilist.co/anime/223",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/dragonball",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S3E24 – Prinz Pilafs Pläne",
+       "url": "https://www.joyn.de/serien/dragonball/3-24-prinz-pilafs-plaene"
+      },
+      {
+       "label": "Neueste gratis Folge: S3E43 – Schneller als das menschliche Auge",
+       "url": "https://www.joyn.de/serien/dragonball/3-43-schneller-als-das-menschliche-auge"
+      }
+     ],
+     "coverage": "Staffel 3: Folge 24–43 (20 gratis)",
+     "dub": {
+      "level": "confirmed",
+      "basis": "Lief als deutsche Fassung im Free-TV (ProSieben MAXX); Joyn zeigt die Folgen aus dem Sender-Programm."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "confirmed"
+  },
+  {
+   "id": "al:154587",
+   "anilistId": 154587,
+   "title": "Frieren: Beyond Journey’s End",
+   "titles": [
+    "Frieren: Beyond Journey’s End",
+    "Sousou no Frieren",
+    "葬送のフリーレン",
+    "Frieren at the Funeral",
+    "장송의 프리렌",
+    "Frieren - Oltre la Fine del Viaggio",
+    "คำอธิษฐานในวันที่จากลา Frieren",
+    "Frieren e a Jornada para o Além",
+    "Frieren – Nach dem Ende der Reise",
+    "葬送的芙莉蓮",
+    "Frieren: Más allá del final del viaje",
+    "Frieren en el funeral",
+    "Sōsō no Furīren",
+    "Frieren. U kresu drogi",
+    "Frieren - Pháp sư tiễn táng",
+    "Фрирен, провожающая в последний путь",
+    "فريرن: ما وراء نهاية الرحلة",
+    "Frieren: Tras finalizar el viaje",
+    "Frieren - Nach dem Ende der Reise"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-qQTzQnEJJ3oB.jpg",
+   "color": "#bbf1a1",
+   "year": 2023,
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "score": 90,
+   "descriptionEn": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about. Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her? Decades after their victory, the funeral of one her friends confronts Frieren with her own near immortality. Frieren sets out to fulfill the last wishes of her comrades and finds herself beginning a new adventure…",
+   "descriptionDe": "Die Elfe Frieren trifft nach 50 Jahren auf ihre ehemaligen Kameraden und wird mit deren Sterblichkeit konfrontiert. Sie beschließt, von nun an die Menschen, die sie auf ihren Abenteuern trifft, besser kennenzulernen. Auf ihren Reisen wird sie von der jungen Fern begleitet, der sie ihr Wissen über Magie weitergibt.",
+   "anilistUrl": "https://anilist.co/anime/154587",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/frieren-nach-dem-ende-der-reise",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S1E26 – Die Höhe der Magie",
+       "url": "https://www.joyn.de/serien/frieren-nach-dem-ende-der-reise/1-26-die-hoehe-der-magie"
+      },
+      {
+       "label": "Neueste gratis Folge: S1E28 – Weil es peinlich wäre, wenn man sich wiedersähe",
+       "url": "https://www.joyn.de/serien/frieren-nach-dem-ende-der-reise/1-28-weil-es-peinlich-waere-wenn-man-sich-wiedersaehe"
+      }
+     ],
+     "coverage": "Staffel 1: Folge 26–28 (3 gratis)",
+     "dub": {
+      "level": "confirmed",
+      "basis": "Lief als deutsche Fassung im Free-TV (ProSieben MAXX); Joyn zeigt die Folgen aus dem Sender-Programm."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "confirmed"
+  },
+  {
+   "id": "al:8425",
+   "anilistId": 8425,
+   "title": "Gosick",
+   "titles": [
+    "Gosick",
+    "GOSICK",
+    "GOSICK",
+    "ゴシック"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx8425-Bn14ayPjnq9o.jpg",
+   "color": null,
+   "year": 2011,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Romance"
+   ],
+   "score": 77,
+   "descriptionEn": "Kazuya Kujou is a foreign student at Saint Marguerite Academy, a luxurious boarding school in the Southern European country of Sauville. Originally from Japan, his jet-black hair and dark brown eyes cause his peers to shun him and give him the nickname \"Black Reaper,\" based on a popular urban legend about the traveler who brings death in the spring.\n\n\n\nOn a day like any other, Kujou visits the school's extravagant library in search of ghost stories. However, his focus soon changes as he becomes curious about a golden strand of hair on the stairs. The steps lead him to a large garden and a beautiful doll-like girl known as Victorique de Blois, whose complex and imaginative foresight allows her to predict their futures, now intertwined.\n\n\n\nWith more mysteries quickly developing—including the appearance of a ghost ship and an alchemist with the power of transmutation—Victorique and Kujou, bound by fate and their unique skills, have no choice but to rely on each other.",
+   "descriptionDe": "Die Schüler der Saint-Marguerite-Akademie sind begeistert von unheimlichen und okkulten Geschichten – das bekommt der aus Japan stammende Kazuya Kujou prompt zu spüren, als er aufgrund seiner schwarzen Haare und braunen Augen schon am ersten Schultag den Titel »Schwarzer Todesgott« verpasst bekommt. Damit er Anschluss zu seinen Mitschülern finden kann, sucht er die Schulbibliothek auf.",
+   "anilistUrl": "https://anilist.co/anime/8425",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/gosick",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S1E1 – Der schwarze Schnitter entdeckt die Fee mit dem goldenen Haar",
+       "url": "https://www.joyn.de/serien/gosick/1-1-der-schwarze-schnitter-entdeckt-die-fee-mit-dem-goldenen-haar"
+      },
+      {
+       "label": "Neueste gratis Folge: S2E12 – Über der Schulter des Schnitters ist die Ewigkeit zu sehen",
+       "url": "https://www.joyn.de/serien/gosick/2-12-ueber-der-schulter-des-schnitters-ist-die-ewigkeit-zu-sehen"
+      }
+     ],
+     "coverage": "Staffel 1: Folge 1–12 (12 gratis) · Staffel 2: Folge 1–12 (12 gratis)",
+     "dub": {
+      "level": "likely",
+      "basis": "Joyn-Katalog (Marke: aniverse TV), deutsche Seite ohne OmU-Kennzeichnung. Tonspur bitte im Player prüfen."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "likely"
+  },
+  {
+   "id": "al:12189",
+   "anilistId": 12189,
+   "title": "Hyouka",
+   "titles": [
+    "Hyouka",
+    "Hyouka",
+    "氷菓",
+    "Hyouka: Forbidden Secrets",
+    "เฮียวกะปริศนาความทรงจำ",
+    "Хёка",
+    "빙과",
+    "冰菓"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12189-zj5AWUYO53Fv.jpg",
+   "color": "#f1e4bb",
+   "year": 2012,
+   "genres": [
+    "Mystery",
+    "Romance",
+    "Slice of Life"
+   ],
+   "score": 78,
+   "descriptionEn": "High school freshman Houtarou Oreki has but one goal: to lead a gray life while conserving as much energy as he can. Unfortunately, his peaceful days come to an end when his older sister, Tomoe, forces him to save the memberless Classics Club from disbandment.\n\n\n\nLuckily, Oreki's predicament seems to be over when he heads to the clubroom and discovers that his fellow first-year, Eru Chitanda, has already become a member. However, despite his obligation being fulfilled, Oreki finds himself entangled by Chitanda's curious and bubbly personality, soon joining the club of his own volition.\n\n\n\nSoon enough, the club's membership grows to four, as Oreki's friends Satoshi Fukube and Mayaka Ibara join. Driven by Chitanda's insatiable curiosity, the members of the Classics Club solve the trivial yet intriguing mysteries that permeate their daily lives.",
+   "descriptionDe": "Houtaro kommt der Bitte seiner großen Schwester nach, dem Klub für klassiche Literatur an seiner Schule beizutreten. Doch zum Füßehochlegen bleibt keine Zeit, denn er und die anderen drei Mitglieder stoßen auf einen seltsamen Vorfall, der bereits 45 Jahre zurückliegt. Um das mysteriöse Rätsel zu lösen, finden sie einige Hinweise in der Geschichtensammlung mit dem Titel Hyouka.",
+   "anilistUrl": "https://anilist.co/anime/12189",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/hyouka",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S1E1 – Die Wiedergeburt des traditionsreichen Klubs für Klassische Literatur",
+       "url": "https://www.joyn.de/serien/hyouka/1-1-die-wiedergeburt-des-traditionsreichen-klubs-fuer-klassische-literatur"
+      },
+      {
+       "label": "Neueste gratis Folge: S1E13 – OVA",
+       "url": "https://www.joyn.de/serien/hyouka/1-13-ova"
+      }
+     ],
+     "coverage": "Staffel 1: Folge 1–13 (13 gratis)",
+     "dub": {
+      "level": "likely",
+      "basis": "Joyn-Katalog (Marke: aniverse TV), deutsche Seite ohne OmU-Kennzeichnung. Tonspur bitte im Player prüfen."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "likely"
+  },
+  {
+   "id": "al:1530",
+   "anilistId": 1530,
+   "title": "Kanon (2006)",
+   "titles": [
+    "Kanon (2006)",
+    "Kanon (2006)",
+    "カノン (2006)",
+    "Kanon Remake",
+    "Kanon 2006",
+    "Kanon"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1530-nkzstlVZhZNG.jpg",
+   "color": "#e4a15d",
+   "year": 2006,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "score": 76,
+   "descriptionEn": "As a young child, Aizawa Yuuichi had often visited his cousin in the city. However, something drastic happened to keep him away for seven long years. Now, Yuuichi returns, his memories of those days are simply gone.\n\n\nSettling into the wintry town, Yuuichi comes across several young girls, all of whom are connected to his past. As he befriends them and continues to interact with them, the long forgotten memories from his childhood begin to resurface...",
+   "descriptionDe": "Die Geschichte folgt einem jungen Mann namens Yuichi Aizawa, der nach sieben Jahren in seine Heimatstadt zurückkehrt. Bei seiner Rückkehr begegnet er mehreren Mädchen aus seiner Vergangenheit, von denen jedes seine eigenen, einzigartigen Geheimnisse in sich trägt. Während Yuichi mit diesen Mädchen interagiert, deckt er die übernatürlichen Elemente um sie herum auf.",
+   "anilistUrl": "https://anilist.co/anime/1530",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/kanon",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S1E1 – Silberne Overtüre",
+       "url": "https://www.joyn.de/serien/kanon/1-1-silberne-overtuere"
+      },
+      {
+       "label": "Neueste gratis Folge: S1E20 – Nachstück des Abschieds",
+       "url": "https://www.joyn.de/serien/kanon/1-20-nachstueck-des-abschieds"
+      }
+     ],
+     "coverage": "Staffel 1: Folge 1–20 (20 gratis)",
+     "dub": {
+      "level": "likely",
+      "basis": "Joyn-Katalog (Marke: aniverse TV), deutsche Seite ohne OmU-Kennzeichnung. Tonspur bitte im Player prüfen."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "likely"
+  },
+  {
+   "id": "al:21459",
+   "anilistId": 21459,
+   "title": "My Hero Academia",
+   "titles": [
+    "My Hero Academia",
+    "Boku no Hero Academia",
+    "僕のヒーローアカデミア",
+    "BNHA",
+    "MHA",
+    "나의 히어로 아카데미아 1기",
+    "나히아 1기",
+    "אקדמיית הגיבורים שלי",
+    "我的英雄学院",
+    "มายฮีโร่ อคาเดเมีย",
+    "أكاديميتي للأبطال",
+    "Η Δική Μου Ακαδημία Ηρώων",
+    "Akademia bohaterów",
+    "Моя геройская академия",
+    "Hősakadémia",
+    "Học Viện Anh Hùng"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21459-nYh85uj2Fuwr.jpg",
+   "color": "#f1d643",
+   "year": 2016,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "score": 76,
+   "descriptionEn": "What would the world be like if 80 percent of the population manifested extraordinary superpowers called “Quirks” at age four? Heroes and villains would be battling it out everywhere! Becoming a hero would mean learning to use your power, but where would you go to study? U.A. High's Hero Program of course! But what would you do if you were one of the 20 percent who were born Quirkless?\n\n\n\nMiddle school student Izuku Midoriya wants to be a hero more than anything, but he hasn't got an ounce of power in him. With no chance of ever getting into the prestigious U.A. High School for budding heroes, his life is looking more and more like a dead end. Then an encounter with All Might, the greatest hero of them all gives him a chance to change his destiny…",
+   "descriptionDe": "Izuku träumt davon, Superheld zu werden. Doch in einer Welt, in der 80 % aller Menschen Superkräfte besitzen, scheint sein Traum unerreichbar: Er hat keine Spezialität. Streame My Hero Academia kostenlos auf Pluto TV.",
+   "anilistUrl": "https://anilist.co/anime/21459",
+   "sources": [
+    {
+     "provider": "pluto",
+     "kind": "stream",
+     "providerName": "Pluto TV",
+     "access": "Gratis mit Werbung (ohne Konto)",
+     "url": "https://pluto.tv/gsa/shows/my-hero-academia/",
+     "episodes": [],
+     "coverage": "Staffel 1: komplett (13 Folgen) · Staffel 2: 13 von 25 Folgen",
+     "dub": {
+      "level": "reported",
+      "basis": "Deutsche Synchro laut Anime2You-Bericht vom 14.11.2026 (\"Sprache: Deutsch\"). Pluto selbst weist die Tonspur nicht in den Seitendaten aus.",
+      "reference": "https://www.anime2you.de/news/1071367/pluto-tv-fruits-basket-und-mehr/"
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Pluto TV verändert sein On-Demand-Angebot laufend; Folgenzahl kann abweichen."
+    }
+   ],
+   "bestDub": "reported"
+  },
+  {
+   "id": "al:21",
+   "anilistId": 21,
+   "title": "ONE PIECE",
+   "titles": [
+    "ONE PIECE",
+    "ONE PIECE",
+    "ONE PIECE",
+    "ワンピース",
+    "海贼王",
+    "וואן פיס",
+    "ون بيس",
+    "วันพีซ",
+    "Vua Hải Tặc",
+    "All'arrembaggio!",
+    "Tutti all'arrembaggio!",
+    "Ντρέηκ, το Κυνήγι του Θησαυρού",
+    "OP",
+    "Ван-Пис",
+    "One Piece"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
+   "color": "#e49335",
+   "year": 1999,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "score": 87,
+   "descriptionEn": "Gold Roger was known as the Pirate King, the strongest and most infamous being to have sailed the Grand Line. The capture and death of Roger by the World Government brought a change throughout the world. His last words before his death revealed the location of the greatest treasure in the world, One Piece. It was this revelation that brought about the Grand Age of Pirates, men who dreamed of finding One Piece (which promises an unlimited amount of riches and fame), and quite possibly the most coveted of titles for the person who found it, the title of the Pirate King.\n\n\nEnter Monkey D. Luffy, a 17-year-old boy that defies your standard definition of a pirate. Rather than the popular persona of a wicked, hardened, toothless pirate who ransacks villages for fun, Luffy’s reason for being a pirate is one of pure wonder; the thought of an exciting adventure and meeting new and intriguing people, along with finding One Piece, are his reasons of becoming a pirate. Following in the footsteps of his childhood hero, Luffy and his crew travel across the Grand Line, experiencing crazy adventures, unveiling dark mysteries and battling strong enemies, all in order to reach One Piece.\n\n\n*This includes the following special episodes:\n\n- Chopperman to the Rescue! Protect the TV Station by the Shore! (Episode 336)\n\n- The Strongest Tag-Team! Luffy and Toriko's Hard Struggle! (Episode 492)\n\n- Team Formation! Save Chopper (Episode 542)\n\n- History's Strongest Collaboration vs. Glutton of the Sea (Episode 590)\n\n- 20th Anniversary! Special Romance Dawn (Episode 907)",
+   "descriptionDe": "Der junge Monkey D. Ruffy stellt eine Mannschaft zusammen, um nach dem legendären Schatz One Piece zu suchen. Die Strohhutpiraten erleben auf ihrer Jagd jede Menge Abenteuer.",
+   "anilistUrl": "https://anilist.co/anime/21",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/one-piece",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S1E108 – One Piece Characters Log: Franky",
+       "url": "https://www.joyn.de/serien/one-piece/1-108-one-piece-characters-log-franky"
+      },
+      {
+       "label": "Neueste gratis Folge: S14E796 – Das Land der Seelen - Big Moms Teufelskraft!",
+       "url": "https://www.joyn.de/serien/one-piece/14-796-das-land-der-seelen-big-moms-teufelskraft"
+      }
+     ],
+     "coverage": "Staffel 1: Folge 108–109 (2 gratis) · Staffel 14: Folge 780–796 (17 gratis)",
+     "dub": {
+      "level": "confirmed",
+      "basis": "Lief als deutsche Fassung im Free-TV (ProSieben MAXX); Joyn zeigt die Folgen aus dem Sender-Programm."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "confirmed"
+  },
+  {
+   "id": "al:158871",
+   "anilistId": 158871,
+   "title": "Pokémon Horizons: The Series",
+   "titles": [
+    "Pokémon Horizons: The Series",
+    "Pocket Monsters (2023)",
+    "ポケットモンスター (2023)",
+    "Pocket Monsters: Liko to Roy no Tabidachi (ポケットモンスター リコとロイの旅立ち)",
+    "Pocket Monsters: Terapagos no Kagayaki (ポケットモンスター テラパゴスのかがやき)",
+    "Pocket Monsters: Terastal Debut (ポケットモンスター テラスタルデビュー)",
+    "Pocket Monsters: Rayquaza Rising (ポケットモンスター レックウザ ライジング)",
+    "Pocket Monsters: Mega Voltage (ポケットモンスター メガボルテージ)",
+    "Pokémon (2023)",
+    "Pokémon Horizontes: A Série",
+    "Pokémon Horyzonty: Seria",
+    "Orizzonti Pokémon: La serie",
+    "Pokémon Horisonter: Serien",
+    "Pokémon: Taivaanranta - Sarja",
+    "Pokémon Yeni Ufuklar: Dizi",
+    "โปเกมอน เดอะซีรีส์ สุดขอบฟ้า"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx158871-GBM9AMDfDRSu.jpg",
+   "color": "#e4bb28",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "score": 73,
+   "descriptionEn": "A new dream and adventure set throughout the entire Pokémon world unfolds in a brand new Pokémon-series following a girl named Liko and a boy named Roy.",
+   "descriptionDe": "",
+   "anilistUrl": "https://anilist.co/anime/158871",
+   "sources": [
+    {
+     "provider": "youtube",
+     "kind": "youtube",
+     "providerName": "YouTube · TOGGO (offizieller Kanal)",
+     "access": "Gratis (YouTube, evtl. Werbung)",
+     "url": "https://www.youtube.com/playlist?list=PLl6LS16_0TSriAVF-YeXydKuAnHPXlxk4",
+     "playlist": "PLl6LS16_0TSriAVF-YeXydKuAnHPXlxk4",
+     "playlistTitle": "Pokémon Horizonte: Die Serie | Ganze Folgen Deutsch | TOGGO",
+     "videos": [
+      {
+       "id": "1rw_DSVwypQ",
+       "title": "Pokémon Horizonte Deutsch | Folge 1 | Der Anhänger, mit dem alles anfängt! | Ganze Folge | TOGGO",
+       "published": "2024-08-02"
+      },
+      {
+       "id": "0CPfL7VO9Hg",
+       "title": "Pokémon Horizonte Deutsch | Folge 2 | Der Anhänger, mit dem alles anfängt! | Ganze Folge | TOGGO",
+       "published": "2024-08-02"
+      },
+      {
+       "id": "OZZM2-6vPzs",
+       "title": "Pokémon Horizonte Deutsch | Folge 3 | Bestimmt! Weil Felori bei mir ist! | Ganze Folge | TOGGO",
+       "published": "2024-08-02"
+      }
+     ],
+     "coverage": "Playlist „Pokémon Horizonte: Die Serie | Ganze Folgen Deutsch | TOGGO“ – hier die 3 neuesten Folgen, die komplette Liste im Player",
+     "dub": {
+      "level": "confirmed",
+      "basis": "Offizieller Sender-Kanal TOGGO: Playlist „Pokémon Horizonte: Die Serie | Ganze Folgen Deutsch | TOGGO“, 3 von 3 Videotiteln mit „Deutsch“, 3 mit „Ganze Folge“."
+     },
+     "checked": "2026-12-03T05:30:30.934Z"
+    }
+   ],
+   "bestDub": "confirmed"
+  },
+  {
+   "id": "al:151807",
+   "anilistId": 151807,
+   "title": "Solo Leveling",
+   "titles": [
+    "Solo Leveling",
+    "Ore dake Level Up na Ken",
+    "俺だけレベルアップな件",
+    "나 혼자만 레벨업",
+    "Na Honjaman Level Up",
+    "Solo Leveling: Поднятие уровня в одиночку"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx151807-it355ZgzquUd.png",
+   "color": "#35bbf1",
+   "year": 2024,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "score": 80,
+   "descriptionEn": "They say whatever doesn’t kill you makes you stronger, but that’s not the case for the world’s weakest hunter Seong Jin-U. After being brutally slaughtered by monsters in a high-ranking dungeon, Jin-U came back with the System, a program only he could see, that’s leveling him up in every way. Now, he’s inspired to discover the secrets behind his powers and the dungeon that spawned them.",
+   "descriptionDe": "Jin-Woo Sung lebt in einer Welt voller Monster, gegen die er als Jäger kämpft. Doch er gehört zu den schwächsten unter seinen Kollegen und muss deren Spott ertragen. Als er bei einem Einsatz tödlich verletzt wird, erhält er jedoch Hilfe von einem mysteriösen Programm. Er überlebt und steigt von da an immer weiter im Rang auf.",
+   "anilistUrl": "https://anilist.co/anime/151807",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/solo-leveling",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S2E8 – Der Blick nach oben war so ermüdend",
+       "url": "https://www.joyn.de/serien/solo-leveling/2-8-der-blick-nach-oben-war-so-ermuedend"
+      },
+      {
+       "label": "Neueste gratis Folge: S2E11 – Es wird sogar noch heftiger",
+       "url": "https://www.joyn.de/serien/solo-leveling/2-11-es-wird-sogar-noch-heftiger"
+      }
+     ],
+     "coverage": "Staffel 2: Folge 8–11 (4 gratis)",
+     "dub": {
+      "level": "confirmed",
+      "basis": "Lief als deutsche Fassung im Free-TV (ProSieben MAXX); Joyn zeigt die Folgen aus dem Sender-Programm."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "confirmed"
+  },
+  {
+   "id": "al:100179",
+   "anilistId": 100179,
+   "title": "Tada Never Falls In Love",
+   "titles": [
+    "Tada Never Falls In Love",
+    "Tada-kun wa Koi wo Shinai",
+    "多田くんは恋をしない",
+    "Tadakun wa Koi wo Shinai",
+    "Tadakoi",
+    "Tada-kun Never Falls In Love",
+    "ทาดะคุงไม่ตกหลุมรัก",
+    "Tada Never Falls in Love"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx100179-jDGTOMxtoDkt.jpg",
+   "color": "#28e4bb",
+   "year": 2018,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "score": 73,
+   "descriptionEn": "Mitsuyoshi Tada, a boy who has never known love, is taking pictures of the cherry blossoms in full bloom when he meets Teresa Wagner, a transfer student from Luxembourg. Upon arriving in Japan, she got lost, separated from her travel companion. Mitsuyoshi helps her and brings her to his grandfather's coffee shop.",
+   "descriptionDe": "Liebe war für den ruhigen Oberschüler Mitsuyoshi Tada bisher nicht wirklich ein Thema. Seine Leidenschaft gehört der Fotografie. Als Tada im Stadtpark die Kirschbäume in voller Blüte auf seiner Kamera bannen möchte, begegnet er Teresa, einer Austauschschülerin aus dem kleinen europäischen Land Larsenburg. Nach einem Missverständnis samt Foto trennen sich die beiden wieder voneinander...",
+   "anilistUrl": "https://anilist.co/anime/100179",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/tada-never-falls-in-love",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S1E1 – Ich kann dich nicht verlassen",
+       "url": "https://www.joyn.de/serien/tada-never-falls-in-love/1-1-ich-kann-dich-nicht-verlassen"
+      },
+      {
+       "label": "Neueste gratis Folge: S1E13 – Ich werde es nie vergessen",
+       "url": "https://www.joyn.de/serien/tada-never-falls-in-love/1-13-ich-werde-es-nie-vergessen"
+      }
+     ],
+     "coverage": "Staffel 1: Folge 1–13 (13 gratis)",
+     "dub": {
+      "level": "likely",
+      "basis": "Joyn-Katalog (Marke: aniverse TV), deutsche Seite ohne OmU-Kennzeichnung. Tonspur bitte im Player prüfen."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "likely"
+  },
+  {
+   "id": "al:130298",
+   "anilistId": 130298,
+   "title": "The Eminence in Shadow",
+   "titles": [
+    "The Eminence in Shadow",
+    "Kage no Jitsuryokusha ni Naritakute!",
+    "陰の実力者になりたくて！",
+    "To Be a Power in the Shadows!",
+    "ชีวิตไม่ต้องเด่น ขอแค่เป็นเทพในเงา",
+    "Un giorno sarò l'eminenza grigia",
+    "TEIS",
+    "Кардинал теней"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx130298-YMdcKHytpWNH.jpg",
+   "color": "#d61a1a",
+   "year": 2022,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "score": 81,
+   "descriptionEn": "Some people just aren’t suited to playing the part of the flashy, in-your-face hero or the dastardly, mustache-twirling villain with larger-than-life panache. Instead, they operate in the shadows and pull the strings of society through wit and cleverness. That’s the role Cid wants to play when he’s transported to another world. Cid spins a yarn or three and becomes the unlikely leader of the underground Shadow Garden organization that fights against a menacing cult (which he totally made up). However, there’s a catch even his wild imagination didn’t see coming: the cult he concocted actually exists, and they’re beyond displeased that his power fantasy just got in the way of their evil plans!",
+   "descriptionDe": "Cid träumte davon, die Schatten zu beherrschen. Nach seinem Tod in der Realität wird er in einer Fantasiewelt wiedergeboren und erkennt, dass seine Träume realer sind als gedacht.",
+   "anilistUrl": "https://anilist.co/anime/130298",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/the-eminence-in-shadow",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S2E1 – Die gesetzlose Stadt",
+       "url": "https://www.joyn.de/serien/the-eminence-in-shadow/2-1-die-gesetzlose-stadt"
+      },
+      {
+       "label": "Neueste gratis Folge: S2E5 – Der die Fäden zieht",
+       "url": "https://www.joyn.de/serien/the-eminence-in-shadow/2-5-der-die-faeden-zieht"
+      }
+     ],
+     "coverage": "Staffel 2: Folge 1–5 (5 gratis)",
+     "dub": {
+      "level": "confirmed",
+      "basis": "Lief als deutsche Fassung im Free-TV (ProSieben MAXX); Joyn zeigt die Folgen aus dem Sender-Programm."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "confirmed"
+  },
+  {
+   "id": "al:3010",
+   "anilistId": 3010,
+   "title": "The Legend of Zorro",
+   "titles": [
+    "The Legend of Zorro",
+    "Kaiketsu Zorro",
+    "快傑ゾロ",
+    "The Magnificent Zorro",
+    "La Légende de Zorro",
+    "La leggenda di Zorro",
+    "La Leyenda del Zorro",
+    "A Lenda de Zorro",
+    "Легенда про Зорро",
+    "Z wie Zorro"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/3010.jpg",
+   "color": "#e4d60d",
+   "year": 1996,
+   "genres": [
+    "Adventure"
+   ],
+   "score": 67,
+   "descriptionEn": "Diego Vega returns from his study trip to discover his homeland is under the army's dictatorship. Diego, refusing to watch idly, disguises himself as Zorro to protect the weak and oppressed. Diego is not a coward but he is unable to win the affections of his sweetheart, Lolita, who is attracted to other more noble men. Diego serenades Lolita as Zorro and fights the evils of his homeland, hoping to capture her heart.",
+   "descriptionDe": "Diego Vega kehrt von seinem Studium in Spanien in seine Heimat zurück. Dort muss er feststellen, dass die Bevölkerung unter der Willkür der Armee leidet. So werden zum Beispiel die Steuern nach Lust und Laune der Armee erhöht. Diego will nicht tatenlos zusehen und verkleidet sich als Zorro, den Rächer der Armen und Schwachen.",
+   "anilistUrl": "https://anilist.co/anime/3010",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/z-wie-zorro",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S1E1 – Diego",
+       "url": "https://www.joyn.de/serien/z-wie-zorro/1-1-diego"
+      },
+      {
+       "label": "Neueste gratis Folge: S2E20 – Der doppelte Zorro",
+       "url": "https://www.joyn.de/serien/z-wie-zorro/2-20-der-doppelte-zorro"
+      }
+     ],
+     "coverage": "Staffel 1: Folge 1–20 (20 gratis) · Staffel 2: Folge 1–20 (20 gratis)",
+     "dub": {
+      "level": "likely",
+      "basis": "Joyn-Katalog (Marke: aniverse TV), deutsche Seite ohne OmU-Kennzeichnung. Tonspur bitte im Player prüfen."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "likely"
+  },
+  {
+   "id": "al:99263",
+   "anilistId": 99263,
+   "title": "The Rising of the Shield Hero",
+   "titles": [
+    "The Rising of the Shield Hero",
+    "Tate no Yuusha no Nariagari",
+    "盾の勇者の成り上がり",
+    "盾之勇者成名录",
+    "ผู้กล้าโล่ผงาด",
+    "Восхождение героя щита"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx99263-LcazQwdlWzMy.jpg",
+   "color": "#5dc9e4",
+   "year": 2019,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "score": 76,
+   "descriptionEn": "Naofumi Iwatani, an uncharismatic Otaku who spends his days on games and manga, suddenly finds himself summoned to a parallel universe! He discovers he is one of four heroes equipped with legendary weapons and tasked with saving the world from its prophesied destruction. As the Shield Hero, the weakest of the heroes, all is not as it seems. Naofumi is soon alone, penniless, and betrayed. With no one to turn to, and nowhere to run, he is left with only his shield. Now, Naofumi must rise to become the legendary Shield Hero and save the world!\n\n\n\nNote:\n\n- The first episode was pre-aired on December 27th, 2018. Regular broadcast began on January 9th, 2019.\n\n- The first episode aired with a runtime of ~47 minutes as opposed to the standard 24 minute long episode.",
+   "descriptionDe": "Der Student Naofumi Iwatani gelangt in eine fremde Welt, in der er zusammen mit drei anderen Männern als Helden des Königs dienen soll, um die Welt vor Monstern zu schützen. Streame The Rising of the Shield Hero kostenlos auf Pluto TV.",
+   "anilistUrl": "https://anilist.co/anime/99263",
+   "sources": [
+    {
+     "provider": "pluto",
+     "kind": "stream",
+     "providerName": "Pluto TV",
+     "access": "Gratis mit Werbung (ohne Konto)",
+     "url": "https://pluto.tv/gsa/shows/the-rising-of-the-shield-hero/",
+     "episodes": [],
+     "coverage": "Staffel 1: Folgen 1–25 (komplett)",
+     "dub": {
+      "level": "reported",
+      "basis": "Deutsche Synchro laut Anime2You-Bericht vom 10.11.2026 (\"Sprache: Deutsch\"). Pluto selbst weist die Tonspur nicht in den Seitendaten aus.",
+      "reference": "https://www.anime2you.de/news/1069625/pluto-tv-shield-hero-und-mehr/"
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Pluto TV verändert sein On-Demand-Angebot laufend; Folgenzahl kann abweichen."
+    }
+   ],
+   "bestDub": "reported"
+  },
+  {
+   "id": "al:13663",
+   "anilistId": 13663,
+   "title": "To Love Ru Darkness",
+   "titles": [
+    "To Love Ru Darkness",
+    "To LOVE-Ru Darkness",
+    "To LOVEる -とらぶる- ダークネス",
+    "To LOVE-Ru Trouble Darkness",
+    "To-Love-Ru Darkness",
+    "ToLoveRu Darkness",
+    "To Love Ru: Darkness"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx13663-kpsCFSRAutWM.jpg",
+   "color": "#e4785d",
+   "year": 2012,
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "score": 71,
+   "descriptionEn": "As close encounters of the twisted kind between the residents of the planet Develuke (represented primarily by the female members of the royal family) and the inhabitants of Earth (represented mainly by one very exhausted Rito Yuki) continue to escalate, the situation spirals even further out of control. When junior princesses Nana and Momo transferred into Earth School where big sister LaLa can (theoretically) keep an eye on them, things SHOULD be smooth sailing. But when Momo decides she'd like to \"supplement\" Rito's relationship with LaLa with a little \"sisterly love,\" you know LaLa's not going to waste any time splitting harems. Unfortunately, it's just about that point that Yami, the Golden Darkness, enters the scene with all the subtleness of a supernova, along with an army of possessed high school students! All of which is certain to make Rito's life suck more than a black hole at the family picnic. Unless, of course, a certain semi-demonic princess can apply a little of her Develukean Whoop Ass to exactly that portion of certain other heavenly bodies!",
+   "descriptionDe": "Lalas kleine Schwester, Momo Belia Deviluke, hat sich in Rito verliebt. Momo plant, Rito ihrer Schwester Lala wegzunehmen. Sie hofft, dass Rito, wenn er Lala heiratet, legal jedes Mädchen heiraten kann, das in ihn verliebt ist.",
+   "anilistUrl": "https://anilist.co/anime/13663",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/to-love-ru-darkness",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S1E1 – Neue Schüler",
+       "url": "https://www.joyn.de/serien/to-love-ru-darkness/1-1-neue-schueler"
+      },
+      {
+       "label": "Neueste gratis Folge: S2E14 – Danke",
+       "url": "https://www.joyn.de/serien/to-love-ru-darkness/2-14-danke"
+      }
+     ],
+     "coverage": "Staffel 1: Folge 1–12 (12 gratis) · Staffel 2: Folge 1–14 (14 gratis)",
+     "dub": {
+      "level": "likely",
+      "basis": "Joyn-Katalog (Marke: aniverse TV), deutsche Seite ohne OmU-Kennzeichnung. Tonspur bitte im Player prüfen."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "likely"
+  },
+  {
+   "id": "al:177476",
+   "anilistId": 177476,
+   "title": "YAIBA: Samurai Legend",
+   "titles": [
+    "YAIBA: Samurai Legend",
+    "Shin Samurai-den YAIBA",
+    "真･侍伝 YAIBA",
+    "True Samurai Legend Yaiba",
+    "Yaiba: Samurai Legend"
+   ],
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177476-kduwwEfxcZtU.jpg",
+   "color": "#e4c95d",
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "score": 70,
+   "descriptionEn": "The protagonist, Yaiba (Kurogane Yaiba), is a wild samurai boy who trains in the jungle with his father, Kenjuro! By chance, Yaiba returns to Japan, where he meets his rival Takeshi Onimaru, who has the same samurai spirit as Yaiba, in a new training ground.\n\n\n\nYaiba is living a life of serious competition, but when Onimaru obtains the “Legendary Demon Sword”, he is on a journey full of spectacle and great adventure...!",
+   "descriptionDe": "Yaiba Kurogane lebt mit seinem Vater mitten im Dschungel und träumt davon, eines Tages ein großer Samurai zu werden. Um dieses Ziel zu erreichen, trainiert er täglich seine Fähigkeiten im Schwertkampf. Als es ihn durch einen Zufall nach Tokio verschlägt, beginnt für den Jungen das größte Abenteuer seines Lebens.",
+   "anilistUrl": "https://anilist.co/anime/177476",
+   "sources": [
+    {
+     "provider": "joyn",
+     "kind": "stream",
+     "providerName": "Joyn",
+     "access": "Gratis mit Werbung",
+     "url": "https://www.joyn.de/serien/yaiba-samurai-legend",
+     "episodes": [
+      {
+       "label": "Erste gratis Folge: S1E1 – Auftritt Yaiba",
+       "url": "https://www.joyn.de/serien/yaiba-samurai-legend/1-1-auftritt-yaiba"
+      },
+      {
+       "label": "Neueste gratis Folge: S1E17 – Der Mann der Yagyu-Schattenschule",
+       "url": "https://www.joyn.de/serien/yaiba-samurai-legend/1-17-der-mann-der-yagyu-schattenschule"
+      }
+     ],
+     "coverage": "Staffel 1: Folge 1–17 (17 gratis)",
+     "dub": {
+      "level": "confirmed",
+      "basis": "Lief als deutsche Fassung im Free-TV (ProSieben MAXX); Joyn zeigt die Folgen aus dem Sender-Programm."
+     },
+     "checked": "2026-12-03T05:30:30.934Z",
+     "note": "Die Joyn-Gratis-Auswahl wechselt mit den Lizenzen; einzelne Folgen können Joyn+ erfordern."
+    }
+   ],
+   "bestDub": "confirmed"
+  }
+ ]
+}
